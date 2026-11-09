@@ -1,40 +1,95 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,55:312e81,100:0891b2&height=190&section=header&text=pott222&fontSize=54&fontColor=f8fafc&animation=fadeIn&fontAlignY=36&desc=AI%20%2F%20bots%20%2F%20osu!&descAlignY=58&descSize=17" alt="pott222 — AI, bots, osu!" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:0f172a,68:1e1b4b,100:312e81&height=220&section=header&text=pott222&fontSize=70&fontColor=e2e8f0&fontAlignY=38&animation=fadeIn&desc=BUILDING%20BOTS%20%E2%80%A2%20EXPLORING%20AI%20%E2%80%A2%20PLAYING%20OSU!&descSize=15&descAlignY=60&descColor=7dd3fc" alt="pott222 — building bots, exploring AI, playing osu!" />
 </div>
 
 <div align="center">
 
-### Привет! Я pott222 👋
+### `// привет, я pott222`
 
-Люблю нейросети, пишу ботов и веб-проекты.  
-А когда не за кодом — скорее всего, играю в **osu!** 🎧
+**Люблю нейросети, создаю ботов и веб-проекты.**  
+В свободное время ловлю ритм в **osu!** 🎧
 
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111827)](https://developer.mozilla.org/docs/Web/JavaScript)
-[![AI](https://img.shields.io/badge/Curious_about-AI-7C3AED?style=for-the-badge&logo=openai&logoColor=white)](https://github.com/topics/artificial-intelligence)
+<br />
 
+[![Python](https://img.shields.io/badge/Python-0b1220?style=for-the-badge&logo=python&logoColor=7dd3fc)](https://www.python.org/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-0b1220?style=for-the-badge&logo=javascript&logoColor=facc15)](https://developer.mozilla.org/docs/Web/JavaScript)
+[![AI](https://img.shields.io/badge/AI%20%2F%20ML-0b1220?style=for-the-badge&logo=openai&logoColor=c4b5fd)](https://github.com/topics/artificial-intelligence)
+[![osu!](https://img.shields.io/badge/osu!-0b1220?style=for-the-badge&logo=osu&logoColor=ff66aa)](https://osu.ppy.sh/)
+
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=7DD3FC&center=true&vCenter=true&repeat=true&width=560&height=35&lines=curiosity+%3E+comfort;turning+ideas+into+working+projects;one+more+map...+then+back+to+code" alt="Animated motto" />
 </div>
 
 ---
 
-### ✨ Над чем работаю
+<table>
+<tr>
+<td width="55%" valign="top">
 
-- Изучаю, как применять **AI и нейросети** в проектах
-- Создаю **ботов** и небольшие веб-приложения
-- Пробую новые идеи — и иногда отдыхаю в **osu!**
+### 🌌 Сейчас в моём мире
 
-### 🚀 Избранные проекты
+```text
+✦  Исследую AI и возможности нейросетей
+✦  Собираю ботов и автоматизирую идеи
+✦  Делаю веб-проекты с характером
+✦  Перезагружаюсь под ритм osu!
+```
 
-| Проект | Описание |
-| --- | --- |
-| [Olo'Kafu'áng](https://github.com/pott222/olo-kafuang) | Сайт клана в атмосфере Пандоры и вселенной «Аватара» |
-| [bot_klan](https://github.com/pott222/bot_klan) | Python-проект с ботом для клана |
-| [avatar-gatekeeper-bot](https://github.com/pott222/avatar-gatekeeper-bot) | Бот для обработки заявок на вступление в чат |
+</td>
+<td width="45%" valign="top">
 
-### 🧰 Использую
+### 🧪 Мой стек
 
-`Python` · `JavaScript` · `HTML` · `CSS` · `AI`
+**Пишу на**  
+`Python` · `JavaScript` · `HTML` · `CSS`
+
+**Интересуюсь**  
+`AI` · `Bots` · `Web` · `Automation`
+
+</td>
+</tr>
+</table>
+
+### 🚀 Проекты
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🌿 [Olo'Kafu'áng](https://github.com/pott222/olo-kafuang)
+Веб-сайт клана в атмосфере Пандоры — мир На'ви, собственный стиль и детали.
+
+</td>
+<td width="50%" valign="top">
+
+#### 🤖 [avatar-gatekeeper-bot](https://github.com/pott222/avatar-gatekeeper-bot)
+Бот для обработки заявок на вступление в чат.
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+#### 🐍 [bot_klan](https://github.com/pott222/bot_klan)
+Python-бот для клана — небольшой проект с большим потенциалом.
+
+</td>
+</tr>
+</table>
 
 <div align="center">
-  <sub>Спасибо, что заглянул! Увидимся в коде — или на карте в osu! 💙</sub>
+
+### `если есть идея — пора дать ей жизнь`
+
+*Спасибо, что заглянул. Увидимся в репозиториях — или на следующей карте.*  
+<sub>🌑 dark mode is a lifestyle · 💠 made with curiosity</sub>
+
+</div>
+
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:312e81,55:0f172a,100:020617&height=110&section=footer" alt="" />
 </div>
